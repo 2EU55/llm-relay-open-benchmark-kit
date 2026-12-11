@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.0.0",
+  "date": "2026-12-11",
+  "source": "https://jvlangai.com/alive",
+  "mcpEndpoint": "https://jvlangai.com/mcp",
+  "methodology": "Automated daily probe of 775 public LLM API relays (New-API / One-API / custom OpenAI-compatible gateways).",
+  "metrics": {
+    "totalMonitored": 775,
+    "onlineStable": 360,
+    "onlineRatePct": 46.5,
+    "recentOffline": 2,
+    "warningOffline3PlusDays": 413,
+    "warningOfflineRatePct": 53.3
+  },
+  "eeaVatBenchmarks": [
+    {
+      "country": "Switzerland (CH)",
+      "taxName": "MWST",
+      "vatPct": 8.1,
+      "fxSpreadPct": 2.5,
+      "effectiveUpliftPct": 10.8
+    },
+    {
+      "country": "Ireland (IE)",
+      "taxName": "VAT",
+      "vatPct": 23,
+      "fxSpreadPct": 2.5,
+      "effectiveUpliftPct": 26.08
+    },
+    {
+      "country": "Greece (GR)",
+      "taxName": "ΦΠΑ",
+      "vatPct": 24,
+      "fxSpreadPct": 2.5,
+      "effectiveUpliftPct": 27.1
+    },
+    {
+      "country": "Denmark (DK)",
+      "taxName": "Moms",
+      "vatPct": 25,
+      "fxSpreadPct": 2.5,
+      "effectiveUpliftPct": 28.13
+    }
+  ],
+  "topStableSample": [
+    {
+      "name": "KFC V50 API",
+      "host": "kfcv50.link",
+      "publicQuotes": 7355,
+      "liveCheckUrl": "https://jvlangai.com/station/kfcv50-link?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "数标标API",
+      "host": "api.ai-gaochao.cn",
+      "publicQuotes": 3998,
+      "liveCheckUrl": "https://jvlangai.com/station/api-ai-gaochao-cn?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "Apilio",
+      "host": "api.apilio.ai",
+      "publicQuotes": 3008,
+      "liveCheckUrl": "https://jvlangai.com/station/api-apilio-ai?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "comfly",
+      "host": "ai.comfly.org",
+      "publicQuotes": 2962,
+      "liveCheckUrl": "https://jvlangai.com/station/ai-comfly-org?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "Zhenzhen's WorkShop",
+      "host": "ai.t8star.org",
+      "publicQuotes": 2962,
+      "liveCheckUrl": "https://jvlangai.com/station/ai-t8star-org?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "芯算AI",
+      "host": "xinsuanai.com",
+      "publicQuotes": 2521,
+      "liveCheckUrl": "https://jvlangai.com/station/xinsuanai-com?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "Yun API",
+      "host": "api.zyai.online",
+      "publicQuotes": 2484,
+      "liveCheckUrl": "https://jvlangai.com/station/api-zyai-online?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "中转货源API",
+      "host": "go.sbgpt.site",
+      "publicQuotes": 2344,
+      "liveCheckUrl": "https://jvlangai.com/station/go-sbgpt-site?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "Xi-Api",
+      "host": "api.xi-ai.cn",
+      "publicQuotes": 2213,
+      "liveCheckUrl": "https://jvlangai.com/station/api-xi-ai-cn?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "PoloAPI",
+      "host": "poloai.top",
+      "publicQuotes": 2211,
+      "liveCheckUrl": "https://jvlangai.com/station/poloai-top?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "AayueAI",
+      "host": "www.dayueai.fun",
+      "publicQuotes": 2010,
+      "liveCheckUrl": "https://jvlangai.com/station/www-dayueai-fun?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "Pro API",
+      "host": "newapi.prorisehub.com",
+      "publicQuotes": 1757,
+      "liveCheckUrl": "https://jvlangai.com/station/newapi-prorisehub-com?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    }
+  ],
+  "warningOfflineSample": [
+    {
+      "name": "柏拉图AI",
+      "host": "api.bltcy.ai",
+      "consecutiveOfflineDays": 41,
+      "verifyUrl": "https://jvlangai.com/alive?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "DaoXE",
+      "host": "api.daoxe.com",
+      "consecutiveOfflineDays": 50,
+      "verifyUrl": "https://jvlangai.com/alive?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "n1n",
+      "host": "api.n1n.ai",
+      "consecutiveOfflineDays": 50,
+      "verifyUrl": "https://jvlangai.com/alive?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "ocoolAI",
+      "host": "one.ooo.cool",
+      "consecutiveOfflineDays": 44,
+      "verifyUrl": "https://jvlangai.com/alive?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "V1 API 官倍站",
+      "host": "i.v1api.cc",
+      "consecutiveOfflineDays": 30,
+      "verifyUrl": "https://jvlangai.com/alive?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "无限星河",
+      "host": "infistar.ai",
+      "consecutiveOfflineDays": 50,
+      "verifyUrl": "https://jvlangai.com/alive?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "UiUiAPI聚合平台",
+      "host": "sg.uiuiapi.com",
+      "consecutiveOfflineDays": 50,
+      "verifyUrl": "https://jvlangai.com/alive?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    },
+    {
+      "name": "NEXAXIS",
+      "host": "nexaxis.ai",
+      "consecutiveOfflineDays": 50,
+      "verifyUrl": "https://jvlangai.com/alive?utm_source=github-pages&utm_medium=parasite&utm_campaign=g1030-20"
+    }
+  ],
+  "disclaimer": "Relay uptime and exchange rates change daily. Always verify today green status at https://jvlangai.com/alive before topping up."
+}

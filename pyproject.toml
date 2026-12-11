@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jvlang-relay"
+version = "0.1.0"
+description = "Read-only CLI for checking LLM API relay uptime and EEA VAT cost benchmarks from jvlangai.com"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jvlang AI Open Benchmark", email = "2EU55@users.noreply.github.com" }]
+keywords = ["llm", "api", "relay", "openai", "claude", "uptime", "benchmark", "mcp"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.urls]
+Homepage = "https://jvlangai.com/alive"
+Repository = "https://github.com/2EU55/llm-relay-open-benchmark-kit"
+Documentation = "https://2eu55.github.io/llm-relay-open-benchmark-kit/"
+
+[project.scripts]
+jvlang-relay = "jvlang_relay.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

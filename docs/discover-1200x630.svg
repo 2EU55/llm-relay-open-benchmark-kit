@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#13223b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="42" width="1104" height="546" rx="22" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <text x="86" y="106" fill="#38bdf8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="22" font-weight="700">JVLANG AI OPEN BENCHMARK · 2026-12-11 · PYPI / DENO JSR / HF DATASETS / ZENODO</text>
+  <text x="86" y="164" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="42" font-weight="800">LLM API 中转站存活基准与 EEA 税费审计</text>
+  <text x="86" y="206" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24">775 家全网自动巡检：仅 360 家在线 (46.5%) · 413 家连续失联预警 (53.3%)</text>
+
+  <rect x="86" y="244" width="242" height="148" rx="16" fill="#111c33" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="110" y="286" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="20">每日监测站点</text>
+  <text x="110" y="346" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="52" font-weight="800">775</text>
+  <text x="110" y="376" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="18">全网公开报价库</text>
+
+  <rect x="350" y="244" width="242" height="148" rx="16" fill="#0d2622" stroke="#10b981" stroke-width="2"/>
+  <text x="374" y="286" fill="#a7f3d0" font-family="system-ui,sans-serif" font-size="20">今日在线绿灯</text>
+  <text x="374" y="346" fill="#34d399" font-family="system-ui,sans-serif" font-size="52" font-weight="800">360</text>
+  <text x="374" y="376" fill="#6ee7b7" font-family="system-ui,sans-serif" font-size="18">存活率 46.5%</text>
+
+  <rect x="614" y="244" width="242" height="148" rx="16" fill="#2a1215" stroke="#ef4444" stroke-width="2"/>
+  <text x="638" y="286" fill="#fecaca" font-family="system-ui,sans-serif" font-size="20">连续 ≥3 天失联</text>
+  <text x="638" y="346" fill="#f87171" font-family="system-ui,sans-serif" font-size="52" font-weight="800">413</text>
+  <text x="638" y="376" fill="#fca5a5" font-family="system-ui,sans-serif" font-size="18">高危预警 53.3%</text>
+
+  <rect x="878" y="244" width="236" height="148" rx="16" fill="#1b1838" stroke="#818cf8" stroke-width="2"/>
+  <text x="902" y="286" fill="#c7d2fe" font-family="system-ui,sans-serif" font-size="20">EEA 四国税费</text>
+  <text x="902" y="346" fill="#a5b4fc" font-family="system-ui,sans-serif" font-size="44" font-weight="800">+10.8~28%</text>
+  <text x="902" y="376" fill="#c7d2fe" font-family="system-ui,sans-serif" font-size="18">CH / IE / GR / DK</text>
+
+  <rect x="86" y="424" width="1028" height="122" rx="16" fill="#0b1528" stroke="#1e293b" stroke-width="2"/>
+  <text x="114" y="468" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="24" font-weight="700">充值前先验今日在线绿灯 · 避开 53.3% 失联高危站</text>
+  <text x="114" y="508" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="22">Live Monitor: https://jvlangai.com/alive  |  Remote MCP: https://jvlangai.com/mcp</text>
+</svg>

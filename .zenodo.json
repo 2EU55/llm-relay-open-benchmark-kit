@@ -1,0 +1,30 @@
+{
+  "title": "Jvlang AI LLM API Relay Survival & EEA Cost Benchmark (2026-12-11)",
+  "upload_type": "dataset",
+  "description": "Automated daily uptime benchmark covering 775 public LLM API relays (360 online / 46.5%, 413 consecutive 3+ days offline warning / 53.3%) plus EEA VAT cost uplift benchmarks (CH 8.1%, IE 23%, GR 24%, DK 25%). Live canonical monitor: https://jvlangai.com/alive",
+  "creators": [
+    {
+      "name": "Jvlang AI Research",
+      "affiliation": "jvlangai.com"
+    }
+  ],
+  "keywords": [
+    "LLM API",
+    "OpenAI API Relay",
+    "Claude API",
+    "Uptime Monitoring",
+    "EEA VAT",
+    "AI Pricing Benchmark"
+  ],
+  "license": "CC-BY-4.0",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://jvlangai.com/alive"
+    },
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "https://github.com/2EU55/llm-relay-open-benchmark-kit"
+    }
+  ]
+}
