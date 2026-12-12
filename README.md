@@ -58,3 +58,11 @@ PYTHONPATH=src python -m jvlang_relay.cli vat 200 IE
 - [防降智验真审计](https://2eu55.github.io/claude-code-anti-nerf-and-relay-audit/)
 - [API 比价 vs 订阅套餐](https://2eu55.github.io/llm-api-pricing-vs-coding-plan/)
 - [多域开源基准套件(本页)](https://2eu55.github.io/llm-relay-open-benchmark-kit/)
+
+<!-- JVLANG-LIVE-2026-12-12-W50-START -->
+## 2026-12-12 Live Cleaned Benchmark Sync (2026-12-12 全站 95,881 条净洗报价（清 3,487 条天价脏价）+ 776 站存活基准)
+
+- **Live Relay Health (2026-12-12)**: **356 / 776 relays online (45.9%)** after purging **3,487** outlier quotes (95,881 verified quotes live) → Check green uptime first: **[jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_medium=repo&utm_campaign=g1030-05)**
+- **Latest Flagships**: **GPT-6.3 Astra** (Official `$8/$40`, cleaned floor `$4/$20` → [Live Quotes](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github&utm_campaign=g1030-05)) | **Gemini 4 Argon** (72h sunset on Dec 15 → migrate to [Gemini 4 Neon `$3/$15`](https://jvlangai.com/models/gemini-4-neon?utm_source=github&utm_campaign=g1030-05)) | **Gemini 3.8 Flash** (20d to Jan 1 2x hike → [Decouple Guide](https://jvlangai.com/guides/gemini-3-8-flash-price-hike-claude-403-decouple?utm_source=github&utm_campaign=g1030-05))
+- **Zero-Backend Tools**: [FX & Multiplier Auditor](/tools/relay-rate-auditor) (`https://jvlangai.com/tools/relay-rate-auditor`) | Remote MCP: `https://jvlangai.com/mcp` | Turnkey 40 Plans: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-05) (WeChat: `2EU5`)
+<!-- JVLANG-LIVE-2026-12-12-W50-END -->
